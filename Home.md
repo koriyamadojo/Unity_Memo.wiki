@@ -19,7 +19,9 @@ Unity公式
 Unityの資料紹介
 ---
 
-* [Unity C# 音ゲーの作り方 初心者でもスマホで遊べる音ゲーが作れる！](https://3dunity.org/game-create-lesson/music-game/)
+* [ゲームの作り方 Unity入門の森 初心者向けゲームプログラミング入門サイト](https://3dunity.org/)
+    * [Unity C# 音ゲーの作り方 初心者でもスマホで遊べる音ゲーが作れる！](https://3dunity.org/game-create-lesson/music-game/)
+* [Unity入門【初心者為の使い方講座】【実際にゲームを作って解説】](https://dkrevel.com/makegame-beginner/)
 * [Geospatial API を使って位置情報を利用したARを作ろう！](https://webar-lab.palanar.com/news/geospatial-api/)
 * [UNITY MACHINE LEARNING AGENTS](https://unity.com/ja/products/machine-learning-agents)
 * [TOPIC 17｜PLATEAU SDKでの活用[1/2]｜PLATEAU SDK for Unityを活用する](https://www.mlit.go.jp/plateau/learning/tpc17-1/)
